@@ -1,34 +1,73 @@
-# Judul Project
+# Sales Dashboard Analysis (Tableau)
 
-Analisis Pengaruh Jenis Barang Terhadap Jumlah Penjualan Barang di Kawasan Asia
+Repository ini berisi notebook Jupyter yang berfungsi sebagai dokumentasi dan referensi untuk **Sales Dashboard** yang dibuat menggunakan **Tableau Public**.
 
-## Repository Outline
-`Bagian ini menjelaskan secara singkat konten/isi dari file yang dipush ke repository`
-
-Contoh:
-```
-1. description.md - Penjelasan gambaran umum project
-2. P0M1_Ghozie_Ikhsan_Fairuz.ipynb - Notebook yang berisi pengolahan data dengan python
-3. P0M1_Ghozie_Ikhsan_Fairuz_dataset.csv - dataset
-```
-
-## Problem Background
-`Program ini dibuat untuk melakukan analisis pengaruh jenis barang terhadap pembelian barang barang di area asia berdasarkan sales report xyz company tahun 2022-2024`
-
-## Project Output
-`Output dari program ini merupakan sebuah dashboard yang dapat dilihat melalui url pada reference.`
-
-## Data
-`Dataset yang dipakai merupakan Sales-report dari XYZ company yang didapat secara personal dari sumber yang kredibel dan dapat dipertanggung jawabkan.`
-
-## Method
-`Projek ini menggunakan metode statistik deskriptif dan inferensial dalam melakukan pengolahan data`
-
-## Stacks
-`Program ini menggunakan program language python untuk pengolahan data dengan beberapa library (pandas, matplotlib, dan seaborn), lalu menggunakan aplikasi tableau untuk membuat dashboard.`
-
-## Reference
-`Dashboard : https://public.tableau.com/views/XYZ-salesreportanalysis/page1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link`
+Notebook ini menyimpan link dashboard serta konteks analisis penjualan yang divisualisasikan secara interaktif.
 
 ---
 
+## 📌 Deskripsi Proyek
+
+Proyek ini bertujuan untuk:
+- Menyajikan visualisasi data penjualan secara interaktif
+- Membantu monitoring performa penjualan melalui dashboard
+- Memberikan insight bisnis berbasis data menggunakan Tableau
+
+Dashboard dibuat menggunakan **Tableau Public** dan dapat diakses melalui link yang tersedia di notebook.
+
+---
+
+## 🔗 Link Dashboard
+
+Dashboard Tableau dapat diakses melalui tautan berikut:
+
+👉 **Tableau Public – Sales Dashboard**  
+(Link tersedia di dalam notebook)
+
+---
+
+## 📂 Struktur Repository
+
+```
+├── notebook.ipynb    # Notebook berisi link & konteks dashboard
+├── README.md         # Dokumentasi proyek
+```
+
+---
+
+## 📊 Insight yang Ditampilkan
+
+Dashboard menampilkan beberapa metrik utama, antara lain:
+- Total penjualan
+- Tren penjualan berdasarkan waktu
+- Distribusi penjualan berdasarkan kategori / wilayah
+- Perbandingan performa produk
+
+*(Insight detail dapat dieksplor langsung melalui dashboard Tableau)*
+
+---
+
+## 🛠️ Tools
+
+- **Tableau Public** – Visualisasi & dashboard
+- **Jupyter Notebook** – Dokumentasi proyek
+
+---
+
+## ⚠️ Catatan
+
+- Notebook ini tidak melakukan pemrosesan data secara langsung
+- Seluruh visualisasi dan analisis utama dilakukan di Tableau
+- Proyek ini bersifat **edukatif dan portofolio**
+
+---
+
+## 👤 Author
+
+**Ghozie Ikhsan**
+
+---
+
+## ⭐ Lisensi
+
+Proyek ini bebas digunakan untuk keperluan pembelajaran dan non-komersial.
